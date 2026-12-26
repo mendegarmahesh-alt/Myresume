@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Mahesh Mendegar — Computer Science and Engineering Student, Belagavi, Karnataka." />
+  <title>Mahesh Mendegar</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("theme");
+        var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        document.documentElement.setAttribute("data-theme", saved || (prefersDark ? "dark" : "light"));
+      } catch (e) {
+        document.documentElement.setAttribute("data-theme", "dark");
+      }
+    })();
+  </script>
+</head>
+<body>
+  <div class="ambient" aria-hidden="true">
+    <span class="orb orb-1"></span>
+    <span class="orb orb-2"></span>
+    <span class="orb orb-3"></span>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <header class="topbar" id="topbar">
+    <a href="#hero" class="brand" aria-label="Mahesh Mendegar">
+      <span class="brand-mark">MM</span>
+    </a>
+
+    <nav class="nav" aria-label="Primary navigation">
+      <a href="#hero" class="nav-link active" data-section="hero">Home</a>
+      <a href="#bio-data" class="nav-link" data-section="bio-data">Bio Data</a>
+      <button
+        type="button"
+        class="theme-toggle"
+        id="themeToggle"
+        aria-label="Toggle dark and light theme"
+        title="Toggle theme"
+      >
+        <svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"></circle>
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+        </svg>
+        <svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Section 1: Hero -->
+    <section class="hero" id="hero" aria-label="Profile overview">
+      <div class="hero-inner">
+        <div class="photo-stage reveal-hero" style="--delay: 0ms">
+          <div class="photo-ring" aria-hidden="true"></div>
+          <div class="photo-frame">
+            <img
+              src="photo.jpg"
+              alt="Mahesh Mendegar"
+              class="profile-photo"
+              width="220"
+              height="220"
+              decoding="async"
+            />
+          </div>
+        </div>
+
+        <h1 class="hero-name reveal-hero" style="--delay: 90ms">
+          Mahesh Mendegar
+        </h1>
+
+        <p class="hero-role reveal-hero" style="--delay: 170ms">
+          Computer Science and Engineering Student
+        </p>
+
+        <p class="hero-location reveal-hero" style="--delay: 240ms">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+            <circle cx="12" cy="10" r="3"></circle>
+          </svg>
+          <span>Belagavi, Karnataka</span>
+        </p>
+
+        <div class="hero-actions reveal-hero" style="--delay: 320ms">
+          <a
+            href="resume.html"
+            class="btn-primary"
+            id="viewResumeBtn"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+              <path d="M14 2v6h6"></path>
+              <path d="M8 13h8M8 17h6"></path>
+            </svg>
+            <span>View Resume</span>
+            <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7 17 17 7"></path>
+              <path d="M7 7h10v10"></path>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <a href="#bio-data" class="scroll-cue" aria-label="Scroll to Bio Data">
+        <span>Bio Data</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m6 9 6 6 6-6"></path>
+        </svg>
+      </a>
+    </section>
+
+    <!-- Section 2: Bio Data -->
+    <section class="biodata" id="bio-data" aria-labelledby="biodata-heading">
+      <div class="section-inner">
+        <div class="section-header reveal">
+          <h2 id="biodata-heading" class="section-title">Bio Data</h2>
+          <div class="title-accent" aria-hidden="true"></div>
+        </div>
+
+        <div class="bio-card reveal" id="bioCard">
+          <dl class="bio-list">
+            <div class="bio-row" style="--row-delay: 0ms">
+              <dt class="bio-label">
+                <span class="bio-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20 21a8 8 0 0 0-16 0"></path>
+                    <circle cx="12" cy="7" r="4"></circle>
+                  </svg>
+                </span>
+                <span>Name</span>
+              </dt>
+              <dd class="bio-value">Mahesh Mendegar</dd>
+            </div>
+
+            <div class="bio-row" style="--row-delay: 55ms">
+              <dt class="bio-label">
+                <span class="bio-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                    <path d="M16 2v4M8 2v4M3 10h18"></path>
+                  </svg>
+                </span>
+                <span>Date of Birth</span>
+              </dt>
+              <dd class="bio-value">05/05/2006</dd>
+            </div>
+
+            <div class="bio-row" style="--row-delay: 110ms">
+              <dt class="bio-label">
+                <span class="bio-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                  </svg>
+                </span>
+                <span>Email</span>
+              </dt>
+              <dd class="bio-value bio-value-action">
+                <a href="mailto:mendegarmahesh2006@gmail.com" class="bio-link">
+                  mendegarmahesh2006@gmail.com
+                </a>
+                <button
+                  type="button"
+                  class="copy-btn"
+                  id="copyEmailBtn"
+                  data-copy="mendegarmahesh2006@gmail.com"
+                  aria-label="Copy email address"
+                  title="Copy email"
+                >
+                  <svg class="copy-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                  </svg>
+                  <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M20 6 9 17l-5-5"></path>
+                  </svg>
+                </button>
+              </dd>
+            </div>
+
+            <div class="bio-row" style="--row-delay: 165ms">
+              <dt class="bio-label">
+                <span class="bio-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                    <rect x="2" y="9" width="4" height="12"></rect>
+                    <circle cx="4" cy="4" r="2"></circle>
+                  </svg>
+                </span>
+                <span>LinkedIn</span>
+              </dt>
+              <dd class="bio-value">
+                <a
+                  href="https://linkedin.com/in/abhishek-hadapad-88202040b"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="bio-link bio-link-external"
+                >
+                  <span>linkedin.com/in/abhishek-hadapad-88202040b</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7"></path>
+                    <path d="M7 7h10v10"></path>
+                  </svg>
+                </a>
+              </dd>
+            </div>
+
+            <div class="bio-row" style="--row-delay: 220ms">
+              <dt class="bio-label">
+                <span class="bio-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                    <path d="M6 12v5c0 2 3 3 6 3s6-1 6-3v-5"></path>
+                  </svg>
+                </span>
+                <span>Course</span>
+              </dt>
+              <dd class="bio-value">B.E. Computer Science and Engineering (2024 - 2028)</dd>
+            </div>
+
+            <div class="bio-row" style="--row-delay: 275ms">
+              <dt class="bio-label">
+                <span class="bio-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M3 21h18M4 18h16M6 18v-7M10 18v-7M14 18v-7M18 18v-7M12 3 2 8h20L12 3z"></path>
+                  </svg>
+                </span>
+                <span>University</span>
+              </dt>
+              <dd class="bio-value">Visvesvaraya Technological University</dd>
+            </div>
+
+            <div class="bio-row" style="--row-delay: 330ms">
+              <dt class="bio-label">
+                <span class="bio-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                </span>
+                <span>Location</span>
+              </dt>
+              <dd class="bio-value">Belagavi, Karnataka</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
